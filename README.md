@@ -14,6 +14,10 @@ The shared page header, one-time startup screen, and browser favicon use the sup
 logo at `assets/schemesathi_logo.png`. Keep that image file at this path when running or
 deploying the app.
 
+## Live App
+
+Try the live application on Streamlit: [SchemeSathi AI](https://schemesathiai.streamlit.app/)
+
 ## Using the app
 
 On the notice page, choose **Upload from Gallery**, **Use Camera**, or **Paste Notice
